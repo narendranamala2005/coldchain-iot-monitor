@@ -3,7 +3,16 @@
 A real-time, bidirectional IoT telemetry and predictive alerting system built entirely in Python. Simulated edge hardware (ESP32 + sensors) streams environmental data over MQTT to a cloud Python analytics dashboard that detects thermal drift before vaccine spoilage occurs and triggers closed-loop hardware alarms.
 
 ## Live Demo
-[Upload Demo Video Here]
+
+
+https://github.com/user-attachments/assets/1f371b2c-d8d1-4a3e-b071-bea19372cea2
+
+
+
+
+
+
+
 
 ## System Architecture
 
